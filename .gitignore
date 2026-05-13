@@ -1,0 +1,7 @@
+node_modules/
+temp/
+bin/
+
+# junk
+177868*.js
+*.player-script.js

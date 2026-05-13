@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YouTube to MP3 Converter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>YouTube to MP3</h1>
+    <p>Convert multiple YouTube videos to MP3 audio files</p>
+  </header>
+
+  <section class="input-section">
+    <textarea id="urlInput" placeholder="Paste YouTube URLs here (one per line)&#10;e.g.&#10;https://www.youtube.com/watch?v=dQw4w9WgXcQ&#10;https://youtu.be/dQw4w9WgXcQ" rows="5"></textarea>
+    <button id="addBtn" class="btn btn-primary">Add URLs</button>
+    <p id="inputError" class="error-msg"></p>
+  </section>
+
+  <section class="queue-section" id="queueSection" style="display:none">
+    <h2>Videos to Convert <span id="queueCount">(0)</span></h2>
+    <div id="queueList"></div>
+    <button id="convertBtn" class="btn btn-accent">
+      <span class="btn-icon">&#9654;</span> Convert All
+    </button>
+  </section>
+
+  <section class="progress-section" id="progressSection" style="display:none">
+    <h2>Converting...</h2>
+    <div class="progress-bar">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+    <div class="progress-info">
+      <span id="progressText">Starting...</span>
+      <span id="progressCount">0 / 0</span>
+    </div>
+    <div class="progress-list" id="progressList"></div>
+  </section>
+
+  <section class="results-section" id="resultsSection" style="display:none">
+    <h2>Conversion Complete</h2>
+    <div class="results-summary" id="resultsSummary"></div>
+    <a id="downloadBtn" class="btn btn-success" style="display:none">
+      <span class="btn-icon">&#8681;</span> Download All MP3s (ZIP)
+    </a>
+    <button id="clearBtn" class="btn btn-secondary">Start New Batch</button>
+    <div class="results-detail" id="resultsDetail"></div>
+  </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
